@@ -1,0 +1,39 @@
+.release-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.release-card {
+  padding: 24px 24px 8px;
+}
+
+.release-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.release-type {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.release-title {
+  font-size: 24px;
+  color: var(--text);
+}
+
+.release-embed {
+  border-radius: var(--radius);
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .release-grid { grid-template-columns: 1fr; }
+}

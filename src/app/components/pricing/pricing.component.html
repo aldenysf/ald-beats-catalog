@@ -1,0 +1,59 @@
+<section class="section pricing">
+  <div class="container">
+    <ald-vinyl-label text="Precios"></ald-vinyl-label>
+    <h2 class="section-title">Invierte en tu sonido</h2>
+    <p class="section-lede">
+      Desde un beat suelto hasta grabación completa con mezcla y master — precios claros, sin letra chica.
+    </p>
+
+    <div class="pricing-grid">
+      @for (group of pricingGroups; track group.title) {
+        <div class="pricing-group card">
+          <h3 class="pricing-group-title">{{ group.title }}</h3>
+          <ul class="pricing-list">
+            @for (item of group.items; track item.name) {
+              <li class="pricing-item">
+                <div class="pricing-item-copy">
+                  <span class="pricing-item-name">{{ item.name }}</span>
+                  @if (item.note) {
+                    <span class="pricing-item-note">{{ item.note }}</span>
+                  }
+                </div>
+                <span class="pricing-item-price">{{ item.price }}</span>
+              </li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+
+    <div class="license-terms">
+      <h3 class="license-terms-title">Licencia vs. exclusiva — ¿qué incluye cada una?</h3>
+
+      <div class="license-table-wrap">
+        <table class="license-table">
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col">Licencia</th>
+              <th scope="col">Exclusiva</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of licenseTerms; track row.label) {
+              <tr>
+                <th scope="row">{{ row.label }}</th>
+                <td>{{ row.lease }}</td>
+                <td>{{ row.exclusive }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+      <p class="license-footnote">
+        En ambos casos ALD BEATS conserva los derechos de autor de la composición — esto es una licencia de uso, no una venta de copyright.
+      </p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,30 @@
+<section class="section beats-catalog">
+  <div class="container">
+    <ald-vinyl-label text="Catálogo de beats"></ald-vinyl-label>
+    <h2 class="section-title">Compra el beat, empieza a grabar</h2>
+    <p class="section-lede">
+      Licencias, exclusivos y trackouts — el catálogo completo vive en Beatstars por ahora.
+    </p>
+
+    <div class="store-card card">
+      <div class="store-copy">
+        <span class="store-kicker">Tienda activa</span>
+        <p class="store-text">
+          Explora el catálogo completo, escucha previews y compra tu licencia al instante.
+        </p>
+      </div>
+      <a class="btn btn-primary" [href]="beatstore.href" target="_blank" rel="noopener">
+        {{ beatstore.label }} ↗
+      </a>
+    </div>
+
+    <!--
+      Cuando quieras vender directamente desde este sitio (sin salir a
+      Beatstars), Beatstars ofrece un reproductor/widget embebible desde
+      tu panel — pega ese <iframe> aquí. Para checkout 100% propio
+      (carrito + pago con tarjeta) hace falta backend + una pasarela
+      como Stripe: es un paso más, pero se puede sumar sobre esta misma
+      estructura cuando estés listo.
+    -->
+  </div>
+</section>

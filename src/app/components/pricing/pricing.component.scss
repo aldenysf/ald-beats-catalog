@@ -1,0 +1,129 @@
+.pricing-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.pricing-group {
+  padding: 32px;
+}
+
+.pricing-group-title {
+  font-size: 20px;
+  color: var(--gold);
+}
+
+.pricing-list {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border-soft);
+}
+
+.pricing-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.pricing-item-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pricing-item-name {
+  font-size: 16px;
+  color: var(--text);
+}
+
+.pricing-item-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.pricing-item-price {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.license-terms {
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border-soft);
+}
+
+.license-terms-title {
+  font-size: 20px;
+  color: var(--text);
+  font-family: var(--font-display);
+  text-transform: uppercase;
+}
+
+.license-table-wrap {
+  margin-top: 24px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.license-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+
+  th, td {
+    text-align: left;
+    padding: 16px 20px;
+    font-size: 14px;
+    line-height: 1.5;
+    border-bottom: 1px solid var(--border-soft);
+  }
+
+  thead th {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: var(--bg-panel-raised);
+  }
+
+  tbody th {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  tbody td {
+    color: var(--text-muted);
+  }
+
+  tbody tr:last-child th,
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+}
+
+.license-footnote {
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--text-faint);
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .pricing-grid { grid-template-columns: 1fr; }
+}

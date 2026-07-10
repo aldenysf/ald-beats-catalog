@@ -1,0 +1,18 @@
+<section class="section platforms">
+  <div class="container">
+    <ald-vinyl-label text="Plataformas"></ald-vinyl-label>
+    <h2 class="section-title">Encuéntrame donde escuchas música</h2>
+
+    <ul class="platform-list">
+      @for (p of platforms; track p.href) {
+        <li>
+          <a class="platform-row" [href]="p.href" target="_blank" rel="noopener">
+            <span class="platform-label">{{ p.label }}</span>
+            <span class="platform-handle">{{ p.handle }}</span>
+            <span class="platform-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</section>

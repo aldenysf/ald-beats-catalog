@@ -1,0 +1,32 @@
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <svg class="waveform" viewBox="0 0 400 100" preserveAspectRatio="none">
+      <g>
+        @for (h of bars; track $index) {
+          <rect
+            [attr.x]="$index * 20"
+            [attr.y]="(100 - h) / 2"
+            width="10"
+            [attr.height]="h"
+            [style.animation-delay.ms]="$index * 70"
+          ></rect>
+        }
+      </g>
+    </svg>
+  </div>
+
+  <div class="container hero-inner">
+    <p class="eyebrow">Productor · Beatmaker · MC</p>
+    <h1 class="wordmark">{{ artist.name }}</h1>
+    <p class="bio">{{ artist.bio }}</p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#discografia">Escuchar catálogo</a>
+      <a class="btn btn-ghost" href="#contacto">Trabajemos juntos</a>
+    </div>
+  </div>
+
+  <a class="scroll-hint" href="#discografia" aria-label="Ir al catálogo">
+    <span></span>
+  </a>
+</header>

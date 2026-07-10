@@ -1,0 +1,18 @@
+<section class="section featured-video">
+  <div class="container">
+    <ald-vinyl-label text="En vivo"></ald-vinyl-label>
+    <h2 class="section-title">{{ video.title }}</h2>
+    <p class="section-lede">Del estudio al escenario — así suena en directo.</p>
+
+    <div class="video-frame card">
+      <iframe
+        [src]="embedUrl"
+        title="Video de YouTube: {{ video.title }}"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        loading="lazy"
+      ></iframe>
+    </div>
+  </div>
+</section>

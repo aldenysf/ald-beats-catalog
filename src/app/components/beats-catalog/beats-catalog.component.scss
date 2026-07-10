@@ -1,0 +1,26 @@
+.store-card {
+  margin-top: 40px;
+  padding: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, var(--bg-panel) 0%, var(--bg-panel-raised) 100%);
+}
+
+.store-kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.store-text {
+  margin-top: 10px;
+  max-width: 420px;
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
