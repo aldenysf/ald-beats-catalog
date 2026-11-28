@@ -9,6 +9,8 @@ export interface Release {
   type: 'Álbum' | 'EP' | 'Single';
   spotifyAlbumId: string;
   year?: string;
+  /** Optional credit line for collabs / features */
+  note?: string;
 }
 
 export interface Platform {
@@ -30,6 +32,26 @@ export const spotifyArtistId = '0fDlJbzyhrKrOvPBuw4LHW';
 
 export const releases: Release[] = [
   {
+    title: "I don't make tiraderas",
+    type: 'EP',
+    spotifyAlbumId: '5OGV5QHH2gh6vQS0RQXTvB',
+    year: '2026',
+    note: 'Con Dababydeserteagle'
+  },
+  {
+    title: 'TDP',
+    type: 'Single',
+    spotifyAlbumId: '31VkimnwtubEtSzqXQf5SC',
+    year: '2026'
+  },
+  {
+    title: 'Terapia de choque',
+    type: 'Single',
+    spotifyAlbumId: '0qHR7HhpkRkK959AUjX6Rd',
+    year: '2025',
+    note: 'Con Waires'
+  },
+  {
     title: 'RAWMANCE',
     type: 'Álbum',
     spotifyAlbumId: '3DGGpEUs3tVYqQjsFxhcXA'
@@ -38,6 +60,20 @@ export const releases: Release[] = [
     title: 'ALD TIME',
     type: 'Álbum',
     spotifyAlbumId: '7DSceNIqReZTUbbuzfCDyT'
+  },
+  {
+    title: 'AUX',
+    type: 'EP',
+    spotifyAlbumId: '2YJj02ZodIwDi4UEoHQSJF',
+    year: '2026',
+    note: 'Colaboración · JayOh · track Mensch'
+  },
+  {
+    title: 'VOLUMENES',
+    type: 'Single',
+    spotifyAlbumId: '70EOm7xRIwZxq5ay5cu1yy',
+    year: '2026',
+    note: 'Colaboración · Dababydeserteagle'
   }
 ];
 
