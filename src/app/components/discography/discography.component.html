@@ -10,8 +10,13 @@
       @for (release of releaseViews; track release.spotifyAlbumId) {
         <article class="release-card card">
           <header class="release-head">
-            <span class="release-type">{{ release.type }}</span>
-            <h3 class="release-title">{{ release.title }}</h3>
+            <div class="release-meta">
+              <span class="release-type">{{ release.type }}@if (release.year) { · {{ release.year }}}</span>
+              <h3 class="release-title">{{ release.title }}</h3>
+              @if (release.note) {
+                <p class="release-note">{{ release.note }}</p>
+              }
+            </div>
           </header>
           <iframe
             class="release-embed"

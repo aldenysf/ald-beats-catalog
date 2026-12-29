@@ -9,6 +9,8 @@ export interface Release {
   type: 'Álbum' | 'EP' | 'Single';
   spotifyAlbumId: string;
   year?: string;
+  /** Optional credit line for collabs / features */
+  note?: string;
 }
 
 export interface Platform {
@@ -30,6 +32,26 @@ export const spotifyArtistId = '0fDlJbzyhrKrOvPBuw4LHW';
 
 export const releases: Release[] = [
   {
+    title: "I don't make tiraderas",
+    type: 'EP',
+    spotifyAlbumId: '5OGV5QHH2gh6vQS0RQXTvB',
+    year: '2026',
+    note: 'Con Dababydeserteagle'
+  },
+  {
+    title: 'TDP',
+    type: 'Single',
+    spotifyAlbumId: '31VkimnwtubEtSzqXQf5SC',
+    year: '2026'
+  },
+  {
+    title: 'Terapia de choque',
+    type: 'Single',
+    spotifyAlbumId: '0qHR7HhpkRkK959AUjX6Rd',
+    year: '2025',
+    note: 'Con Waires'
+  },
+  {
     title: 'RAWMANCE',
     type: 'Álbum',
     spotifyAlbumId: '3DGGpEUs3tVYqQjsFxhcXA'
@@ -38,6 +60,20 @@ export const releases: Release[] = [
     title: 'ALD TIME',
     type: 'Álbum',
     spotifyAlbumId: '7DSceNIqReZTUbbuzfCDyT'
+  },
+  {
+    title: 'AUX',
+    type: 'EP',
+    spotifyAlbumId: '2YJj02ZodIwDi4UEoHQSJF',
+    year: '2026',
+    note: 'Colaboración · JayOh · track Mensch'
+  },
+  {
+    title: 'VOLUMENES',
+    type: 'Single',
+    spotifyAlbumId: '70EOm7xRIwZxq5ay5cu1yy',
+    year: '2026',
+    note: 'Colaboración · Dababydeserteagle'
   }
 ];
 
@@ -80,25 +116,21 @@ export interface PricingGroup {
   items: PricingItem[];
 }
 
-// TODO: ajustar precio de licencia exclusiva ($180 individual / $150 c/u en pack de 2)
-// son valores sugeridos de mercado, no confirmados por el artista.
 export const pricingGroups: PricingGroup[] = [
   {
     title: 'Beats',
     items: [
-      { name: 'Licencia — 1 beat', price: '$40 USD', note: 'No exclusiva · MP3 + WAV' },
-      { name: 'Licencia — 2 beats', price: '$35 USD c/u', note: 'No exclusiva · MP3 + WAV' },
-      { name: 'Exclusiva — 1 beat', price: '$180 USD', note: 'Incluye trackout (stems)' },
-      { name: 'Exclusiva — 2 beats', price: '$150 USD c/u', note: 'Incluye trackout (stems) · Pack de 2' }
+      { name: 'Licencia — 1 beat', price: '$40.000 CLP', note: 'No exclusiva · MP3 + WAV' },
+      { name: 'Licencia — 2 beats', price: '$60.000 CLP', note: '$30.000 c/u · No exclusiva · MP3 + WAV' },
+      { name: 'Exclusiva — 1 beat', price: '$100.000 CLP', note: 'Incluye trackout (stems)' }
     ]
   },
   {
     title: 'Estudio',
     items: [
-      { name: 'Grabación', price: '$15.000 CLP', note: 'Por hora' },
+      { name: 'Pauta de mezcla / Grabación de voces', price: '$20.000 CLP', note: 'Por día' },
       { name: 'Mezcla y Master', price: '$60.000 CLP', note: 'Por canción' },
-      { name: 'Pack: Grabación + Mezcla y Master', price: 'Desde $75.000 CLP', note: '1 hora de grabación incluida' },
-      { name: 'Pack: Solo Mezcla y Master', price: '$60.000 CLP', note: 'Traes tu grabación ya lista' }
+      { name: 'Pack: Beat + Mezcla y Master', price: '$100.000 CLP', note: 'Licencia de beat incluida' }
     ]
   }
 ];

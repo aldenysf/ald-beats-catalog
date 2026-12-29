@@ -10,10 +10,13 @@
 }
 
 .release-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
   margin-bottom: 18px;
+}
+
+.release-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .release-type {
@@ -25,8 +28,15 @@
 }
 
 .release-title {
+  margin: 0;
   font-size: 24px;
   color: var(--text);
+}
+
+.release-note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
 }
 
 .release-embed {
